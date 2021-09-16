@@ -12,7 +12,7 @@ Select the storage type by setting the `STORAGES_BACKEND` environment variable t
 Example:
 
 ```shell
-export STORAGES_BACKEND=storages.backends.file_system.FileSystemStorage`
+export STORAGES_BACKEND=storages.backends.file_system.FileSystemStorage
 ```
 
 For further setup guide follow the page related to the specific storage. 
