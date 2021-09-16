@@ -1,13 +1,17 @@
+# Installation
+
 Install the `simple-storage` package:
 
 ```shell
 pip install simple-storage
 ```
 
+# Configuration
+
 Select the storage type by setting the `STORAGES_BACKEND` environment variable to one of the following values:
 
-- `storages.backends.file_system.FileSystemStorage` - for File System storage
-- `storages.backends.amazon_s3.AmazonS3Storage` - for AWS S3 storage
+- `storages.backends.file_system.FileSystemStorage` - for File System Storage
+- `storages.backends.amazon_s3.AmazonS3Storage` - for AWS S3 Storage
 
 Example:
 
@@ -15,4 +19,36 @@ Example:
 export STORAGES_BACKEND=storages.backends.file_system.FileSystemStorage
 ```
 
-For further setup guide follow the page related to the specific storage. 
+# Storages
+
+## File System Storage
+
+For this storage you need to point the existing path in your file system, where all the data would be stored.
+
+To do so you need to set the `STORAGES_PATH` environment variable to the **existing** path of your choice.
+
+Example
+
+```shell
+export STORAGES_PATH=/app/media
+```
+
+## AWS S3 Bucket Storage
+
+For this storage you need to set the following environment variables:
+
+- `STORAGES_AWS_ACCESS_KEY_ID` - Your AWS access key ID.
+- `STORAGES_AWS_SECRET_ACCESS_KEY` - Your AWS secret access key.
+- `STORAGES_BUCKET_NAME` - The bucket name that you want to use.
+
+Example:
+
+```shell
+export STORAGES_AWS_ACCESS_KEY_ID=AKIAIOSFODNN7EXAMPLE
+export STORAGES_AWS_SECRET_ACCESS_KEY=wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
+export STORAGES_BUCKET_NAME=your-exaple-bucket-name
+```
+
+> In case you encounter any problems with finding your AWS credentials please read [this page][1] as a reference.
+
+[1]: https://docs.aws.amazon.com/general/latest/gr/aws-sec-cred-types.html
