@@ -1,1 +1,1 @@
-Copyright &copy; Merixstudio 2021
+&copy; Merixstudio 2021
