@@ -39,14 +39,14 @@ For this storage you need to set the following environment variables:
 
 - `STORAGES_AWS_ACCESS_KEY_ID` - Your AWS access key ID.
 - `STORAGES_AWS_SECRET_ACCESS_KEY` - Your AWS secret access key.
-- `STORAGES_BUCKET_NAME` - The bucket name that you want to use.
+- `STORAGES_AWS_BUCKET_NAME` - The bucket name that you want to use.
 
 Example:
 
 ```shell
 export STORAGES_AWS_ACCESS_KEY_ID=AKIAIOSFODNN7EXAMPLE
 export STORAGES_AWS_SECRET_ACCESS_KEY=wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
-export STORAGES_BUCKET_NAME=your-exaple-bucket-name
+export STORAGES_AWS_BUCKET_NAME=your-exaple-bucket-name
 ```
 
 > In case you encounter any problems with finding your AWS credentials please read [this page][1] as a reference.
