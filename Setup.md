@@ -12,6 +12,7 @@ Select the storage type by setting the `STORAGES_BACKEND` environment variable t
 
 - `storages.backends.file_system.FileSystemStorage` - for File System Storage
 - `storages.backends.amazon_s3.AmazonS3Storage` - for AWS S3 Storage
+- `storages.backends.google_cloud.GoogleCloudStorage` - for Google Cloud Storage
 
 Example:
 
@@ -46,7 +47,21 @@ Example:
 ```shell
 export STORAGES_AWS_ACCESS_KEY_ID=AKIAIOSFODNN7EXAMPLE
 export STORAGES_AWS_SECRET_ACCESS_KEY=wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
-export STORAGES_AWS_BUCKET_NAME=your-exaple-bucket-name
+export STORAGES_AWS_BUCKET_NAME=your-example-bucket-name
+```
+
+## Google Cloud Storage
+
+For this storage you need to set the following environment variables:
+
+- `STORAGES_GOOGLE_CLOUD_CREDENTIALS` - Your Google Cloud credentials Base64-encoded
+- `STORAGES_GOOGLE_CLOUD_BUCKET_NAME` - The bucket name that you want to use.
+
+Example:
+
+```shell
+export STORAGES_GOOGLE_CLOUD_CREDENTIALS=h5vn7nht4nhv547bghw75vbt5nhtp5wn
+exoirt STORAGES_GOOGLE_CLOUD_BUCKET_NAME=your-example-bucket-name
 ```
 
 > In case you encounter any problems with finding your AWS credentials please read [this page][1] as a reference.
