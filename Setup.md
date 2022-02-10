@@ -63,7 +63,7 @@ Example:
 
 ```shell
 export STORAGES_GOOGLE_CLOUD_CREDENTIALS=h5vn7nht4nhv547bghw75vbt5nhtp5wn
-exoirt STORAGES_GOOGLE_CLOUD_BUCKET_NAME=your-example-bucket-name
+export STORAGES_GOOGLE_CLOUD_BUCKET_NAME=your-example-bucket-name
 ```
 
 > In case you encounter any problems with finding your Google Cloud credentials JSON file please follow [this guide][2].
